@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Ritu 💖</title>
+  <style>
+    body {
+      background: linear-gradient(#ffdee9, #b5fffc);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background-color: #555;
+      color: white;
+      position: absolute;
+    }
+
+    #message {
+      display: none;
+      margin-top: 40px;
+      font-size: 18px;
+      color: #333;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Ritu 💕</h1>
+  <h2>Will you be my Valentine? 🌹</h2>
+
+  <button id="yes" onclick="showMessage()">Yes 💖</button>
+  <button id="no" onmouseover="moveNo()">No 🙈</button>
+
+  <div id="message">
+    <p>
+      Ritu, from the moment you came into my life, everything started feeling warmer and brighter.<br><br>
+      Your smile has a magic that instantly makes my bad days better.<br><br>
+      The way you care, laugh, and understand me means more than you’ll ever know.<br><br>
+      With you, even silence feels comfortable and moments feel special.<br><br>
+      I don’t need perfect days, I just need days with you in them.<br><br>
+      You are my happiness, my calm, and my favorite person.<br><br>
+      So today, with all my heart, I just want to ask you…<br><br>
+      Will you be my Valentine, Ritu? ❤️
+    </p>
+  </div>
+
+  <script>
+    function moveNo() {
+      const noBtn = document.getElementById("no");
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 100);
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    }
+
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
